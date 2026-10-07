@@ -1,0 +1,33 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets - do NOT upload
+dataset/
+*.csv
+*.parquet
+*.zip
+
+# Trained models
+models/*.pkl
+models/*.joblib
+models/*.json
+models/*.ubj
+
+# Temporary files
+*.tmp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
